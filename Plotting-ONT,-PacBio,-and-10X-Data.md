@@ -1,1 +1,1 @@
-This page documents how images are different when creating images from non-Illumina sequencing data, specifically long reads from Pacific Biosciences or Oxford Nanopore Technology, and linked reads from the 10X Genomics platform.
+This page documents how images are different when created from non-Illumina sequencing data, specifically long reads from Pacific Biosciences or Oxford Nanopore Technology, and linked reads from the 10X Genomics platform.
