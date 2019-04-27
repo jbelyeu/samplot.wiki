@@ -30,12 +30,12 @@ The repo may then be cloned:
 git clone https://github.com/jbelyeu/samplot.git
 ```
 
-For ease of use you may choose to place the scripts `samplot.py` and `samplot_vcf.py`, from the `src/` directory of this repo, in your own bin directory. This is not required, however.
+For ease-of-use you may choose to place the scripts `samplot.py` and `samplot_vcf.py`, from the `src/` directory of this repo, in your own bin directory. This is not required, however.
 
 
 ### Additional Information
 samplot has a number of available command-line parameters to improve the utility of the plots created. For basic information, including more in-depth discussion of the example above, go to the [Basic Options ](https://github.com/jbelyeu/samplot/wiki/Basic-Options) page. For more complex options, go to the [Advanced Options ](https://github.com/jbelyeu/samplot/wiki/Advanced-Options) page.
 
-samplot supports sequence data from Illumina, Oxford Nanopore Technology, Pacific Biosciences, and 10X Genomics. For more information, see [Plotting-ONT,-PacBio,-and-10X-Data ](https://github.com/jbelyeu/samplot/wiki/Plotting-ONT,-PacBio,-and-10X-Data) page.
+samplot supports sequence data from Illumina, Oxford Nanopore Technology, Pacific Biosciences, and 10X Genomics. For more information, see [Plotting ONT, PacBio, and 10X Data](https://github.com/jbelyeu/samplot/wiki/Plotting-ONT,-PacBio,-and-10X-Data) page.
 
 samplot_vcf is a powerful tool for analysis of structural variants from a VCF file. For more information, see [Plotting variants from a VCF](https://github.com/jbelyeu/samplot/wiki/Plotting-variants-from-a-VCF) page.
