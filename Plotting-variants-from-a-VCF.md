@@ -1,0 +1,1 @@
+This page documents the options available through the `samplot_vcf.py` script.
