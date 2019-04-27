@@ -1,0 +1,1 @@
+This page explains the basic options available in samplot.
