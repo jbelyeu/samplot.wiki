@@ -1,0 +1,1 @@
+How to run tests on `samplot.py` and `samplot_vcf.py`.
