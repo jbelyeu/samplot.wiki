@@ -1,5 +1,5 @@
 # Samplot
-Samplot is a command line tool for rapid, multi-sample structural variant visualization. Samplot takes SV coordinates and uses reads from CRAM or BAM files to produce high-quality images that highlight any alignment and depth signals that substantiate the SV,
+Samplot is a command line tool for rapid, multi-sample structural variant visualization. Samplot takes SV coordinates and uses reads from CRAM or BAM files to produce high-quality images that highlight any alignment and depth signals that substantiate the SV.
 
 ### Example: 
 The following command creates a plot of read data from three samples where a deletion has occurred in the region 1:24804398-24807302. The resulting plot is saved to a file called 1_24804398_24807302_DEL_trio.png.
