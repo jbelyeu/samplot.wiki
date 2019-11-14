@@ -1,4 +1,4 @@
-Samplot has a large number of command-line parameters. This page will describe the essential parameters in detail and a few of the optional but often recommended parameters.
+`Samplot` has a large number of command-line parameters. This page will describe the essential parameters in detail and a few of the optional but often recommended parameters.
 
 ### Essential parameters:
 ```
@@ -15,7 +15,7 @@ Samplot has a large number of command-line parameters. This page will describe t
                         Reference file for CRAM, required if CRAM files used
 ```
 * -b is a list of BAM or CRAM filenames with spaces between them (i.e. `-b bam1.bam bam2.bam`).
-* -o is the name for the new image file that will be created. Allowed types are .png, .jpg, .jpeg, .pdf, and .svg. If you re-use a plot name, be aware than samplot will overwrite the older file.
+* -o is the name for the new image file that will be created. Allowed types are .png, .jpg, .jpeg, .pdf, and .svg. If you re-use a plot name, be aware that `samplot plot` will overwrite the older file.
 * -c is the chromosome of the variant. 
 * -s is the chromosomal coordinate of the start of the variant. 
 * -e is the chromosomal coordinate of the end of the variant.
@@ -48,4 +48,4 @@ Samplot has a large number of command-line parameters. This page will describe t
 * -A a space-delimited list of annotation files. These may include repeat annotations or other information useful for analysis of structural variant calls.
 * --zoom an integer number of bases around the breakpoints of the variant to include in the plot. This is especially useful for very large variants and is highly recommended when plotting variants at least 1 megabase in length. The plot will show the positions set with the `-s` and `-e` parameters +/- `--zoom`, with a dotted line connecting the ends of the variant bar at the top to show that part of the interval between those ends has been removed from the plot. If the zoom distance is greater than the window size, a warning message will print and zoom will be ignored. An example of a zoomed image is shown below, with a zoom distance of 1000bp.
 
-![zoom_example](https://github.com/jbelyeu/samplot/blob/testing/test/data/test_imgs/DUP_4_99813786_99817098_zoom.png?raw=true)
+![zoom_example](https://github.com/jbelyeu/samplot/blob/master/test/data/test_imgs/DUP_4_99813786_99817098_zoom.png?raw=true)
