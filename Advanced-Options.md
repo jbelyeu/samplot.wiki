@@ -1,4 +1,4 @@
-This page documents the use of the advanced options in `samplot.py`. This will include nearly all possible parameters to samplot that are not explained in the Basic Options page.
+This page documents the use of the advanced options in `samplot plot`. This will include nearly all possible parameters to `samplot plot` that are not explained in the Basic Options page.
 
 ```
   --marker_size MARKER_SIZE
