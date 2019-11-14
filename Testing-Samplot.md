@@ -1,4 +1,6 @@
-### Run tests
+# Run tests
+
+## Manual tests
 Testing samplot is (should be) simple. Assuming you have the repository cloned locally, cd to the `test/data/` directory and run the `commands.sh` script (you may choose to remove the existing test directories first to ensure that output is newly generated). You must have the hg19 human reference genome in bgzipped format to successfully run these tests, so the test script will download that reference. This may take some time, but will not be repeated if the reference remains in the `test/data/` directory.
 
 ```
@@ -16,3 +18,9 @@ If you desire to re-download the entire test dataset from the [Genome in a Bottl
 ```
 bash subset_alignments.sh
 ```
+
+## Functional tests
+The functional testing suite is even simpler to run. While in the `/test/func/` directory, run `bash samplot_test.sh`. 
+
+## Unit tests
+The unit testing suite is also simple to run. While in the `/test/unit/` directory, run `python samplot_test.py`. 
