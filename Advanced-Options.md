@@ -29,7 +29,8 @@ This page documents the use of the advanced options in `samplot plot`. This will
                         --annotation_files
   --coverage_tracktype {stack,superimpose,none}
                         type of track to use for low MAPQ coverage plot.
-  -a, --print_args      Print commandline arguments
+  -a, --print_args      Print commandline arguments to a json file, useful
+                        with PlotCritic
   -H PLOT_HEIGHT, --plot_height PLOT_HEIGHT
                         Plot height
   -W PLOT_WIDTH, --plot_width PLOT_WIDTH
